@@ -1,16 +1,23 @@
 #include <stdio.h>
 
 int main(void){
-    int x,y; //deklaration der variablen x und y
-    x=1000; //initialisierung der variablen x mit dem wert 1000
-    y=2000; //initialisierung der variablen y mit dem wert 2000
-    // %d:placeholder for integer values coming from the variables x and y
-    printf("der wert von x:%d\n",x);
-    printf("der wert von y:%d\n",y);
-    printf("der wert von x+y:%d\n",x+y);
-	printf("Hello, world ich bins!\n");
-	printf("Hello, world ich bins!\n");
-	printf("Hello, world ich bins!\n");
-	printf("Hello, world ich bins!\n");
+    int x, y;
+    int sum;
+    int rem;// remainder
+     float div;
+
+    printf("Geben Sie den ersten Wert ein: ");
+    scanf("%d", &x); 
+    printf("Geben Sie den zweiten Wert ein: ");
+    scanf("%d", &y);
+    sum = x + y;
+    div = (float)x / (float)y;
+    rem = x % y;
+     printf("der wert von x+y:%d\n", sum);
+    printf("der wert von x/y:%.2f\n", div);
+    div = x / y;
+	printf("der wert von x/y:%d\n", div);
+    printf("der wert von x/y:%d\n",x/y);
+    printf("der wert von x%%y:%d\n", rem);
 	return 0;
 }
