@@ -47,4 +47,4 @@ int main(void)
     print_sequence(down_start, down_end, -1);
 
     return 0;
-}
+}s
